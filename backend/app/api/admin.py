@@ -394,6 +394,55 @@ async def apify_webhook(
     }
 
 
+class IngestRequest(BaseModel):
+    """Direct ingest from free scrapers — no Apify needed."""
+    platform_slug: str
+    items: List[Dict[str, Any]]
+
+
+@router.post("/scrape/ingest")
+def ingest_scrape_data(body: IngestRequest, db: Session = Depends(get_db)):
+    """
+    Ingest scraped items directly from any scraper (e.g. Playwright + OpenAI).
+    Accepts { platform_slug, items: [...] } and runs the same upsert pipeline
+    as the Apify webhook, without requiring Apify at all.
+    """
+    platform = _get_platform_or_404(db, body.platform_slug)
+
+    run = ScrapeRun(
+        id=uuid.uuid4(),
+        platform_id=platform.id,
+        apify_run_id=None,
+        status="started",
+        started_at=datetime.now(timezone.utc),
+    )
+    db.add(run)
+    db.flush()
+
+    try:
+        created, updated = _process_items(db, body.items, platform, run)
+    except Exception as exc:
+        run.status = "failed"
+        run.error_message = str(exc)
+        run.completed_at = datetime.now(timezone.utc)
+        db.commit()
+        raise HTTPException(status_code=500, detail=f"Ingest failed: {exc}")
+
+    run.status = "completed"
+    run.records_inserted = created
+    run.records_updated = updated
+    run.completed_at = datetime.now(timezone.utc)
+    db.commit()
+
+    return {
+        "run_id": str(run.id),
+        "platform": platform.slug,
+        "records_scraped": run.records_scraped,
+        "records_created": created,
+        "records_updated": updated,
+    }
+
+
 @router.post("/seed")
 def seed_database(db: Session = Depends(get_db)):
     """Seed with mock data — only for local development when real scraping isn't available."""
