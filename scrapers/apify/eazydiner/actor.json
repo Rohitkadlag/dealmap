@@ -1,0 +1,10 @@
+{
+  "actorSpecification": 1,
+  "name": "eazydiner-scraper",
+  "title": "EazyDiner Dining Discounts Scraper",
+  "description": "Scrapes dine-in discount offers from EazyDiner for specified cities",
+  "version": "0.1",
+  "buildTag": "latest",
+  "environmentVariables": [],
+  "dockerfile": "./Dockerfile"
+}

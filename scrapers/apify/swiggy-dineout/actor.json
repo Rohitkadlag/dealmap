@@ -1,0 +1,10 @@
+{
+  "actorSpecification": 1,
+  "name": "swiggy-dineout-scraper",
+  "title": "Swiggy Dineout Dining Discounts Scraper",
+  "description": "Scrapes dining discount offers from Swiggy Dineout for specified cities",
+  "version": "0.1",
+  "buildTag": "latest",
+  "environmentVariables": [],
+  "dockerfile": "./Dockerfile"
+}

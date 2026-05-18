@@ -1,0 +1,36 @@
+version: '3.8'
+services:
+  db:
+    image: postgis/postgis:15-3.3
+    environment:
+      POSTGRES_USER: dineapp
+      POSTGRES_PASSWORD: dineapp123
+      POSTGRES_DB: dinedb
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U dineapp -d dinedb"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+  backend:
+    build: ./backend
+    ports:
+      - "8000:8000"
+    environment:
+      DATABASE_URL: postgresql://dineapp:dineapp123@db:5432/dinedb
+      SECRET_KEY: dev-secret-key-change-in-prod
+      APIFY_API_TOKEN: ${APIFY_API_TOKEN:-}
+      APIFY_ACTOR_ID: ${APIFY_ACTOR_ID:-}
+      CORS_ORIGINS: '["http://localhost:3000","http://127.0.0.1:8000"]'
+    depends_on:
+      db:
+        condition: service_healthy
+    volumes:
+      - ./backend:/app
+
+volumes:
+  pgdata:

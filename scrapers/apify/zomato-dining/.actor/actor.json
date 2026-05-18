@@ -1,0 +1,9 @@
+{
+  "actorSpecification": 1,
+  "name": "zomato-dining-scraper",
+  "title": "Zomato Dining Discounts Scraper",
+  "description": "Scrapes dine-in discount offers from Zomato Dining using network request interception.",
+  "version": "0.1",
+  "buildTag": "latest",
+  "dockerfile": "../Dockerfile"
+}

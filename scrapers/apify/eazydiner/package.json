@@ -1,0 +1,10 @@
+{
+  "name": "eazydiner-scraper",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "src/main.js",
+  "scripts": { "start": "node src/main.js" },
+  "dependencies": {
+    "apify": "^3.1.0"
+  }
+}

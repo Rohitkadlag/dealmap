@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+psycopg2-binary
+geoalchemy2
+alembic
+pydantic
+pydantic-settings
+python-dotenv
+httpx
+fuzzywuzzy
+python-Levenshtein
+haversine
+python-jose[cryptography]
+passlib[bcrypt]

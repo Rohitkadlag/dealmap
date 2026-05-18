@@ -1,0 +1,1170 @@
+[
+  {
+    "restaurant_name": "Social",
+    "locality": "Koramangala",
+    "city": "Bengaluru",
+    "address": "118, Koramangala 5th Block, Bengaluru, Karnataka 560095",
+    "latitude": 12.9352,
+    "longitude": 77.6245,
+    "cuisine": "Continental, North Indian, Beverages",
+    "platforms": {
+      "swiggy": {
+        "rating": 4.2,
+        "source_url": "https://www.swiggy.com/dineout/social-koramangala-bangalore",
+        "offers": [
+          {
+            "offer_title": "20% off on food bill",
+            "discount_percentage": 20,
+            "discount_value": null,
+            "max_discount": 400,
+            "min_order_value": 500,
+            "valid_days": "Mon-Sun",
+            "valid_times": "All Day",
+            "terms": "Valid on dine-in only. Not valid on beverages."
+          }
+        ]
+      },
+      "zomato": {
+        "rating": 4.3,
+        "source_url": "https://www.zomato.com/bangalore/social-koramangala/dining",
+        "offers": [
+          {
+            "offer_title": "25% off up to ₹500",
+            "discount_percentage": 25,
+            "discount_value": null,
+            "max_discount": 500,
+            "min_order_value": 600,
+            "valid_days": "Mon-Thu",
+            "valid_times": "12pm-4pm",
+            "terms": "Valid for Zomato Gold members. Applicable on dine-in only."
+          }
+        ]
+      },
+      "eazydiner": {
+        "rating": 4.1,
+        "source_url": "https://www.eazydiner.com/bengaluru/social-koramangala-1001",
+        "offers": [
+          {
+            "offer_title": "Up to 25% off on total bill",
+            "discount_percentage": 25,
+            "discount_value": null,
+            "max_discount": null,
+            "min_order_value": 400,
+            "valid_days": "Mon-Sun",
+            "valid_times": "All Day",
+            "terms": "Pre-booking required via EazyDiner."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "restaurant_name": "Toit Brewpub",
+    "locality": "Indiranagar",
+    "city": "Bengaluru",
+    "address": "298, 100 Feet Road, Indiranagar, Bengaluru, Karnataka 560038",
+    "latitude": 12.9784,
+    "longitude": 77.6408,
+    "cuisine": "Continental, Finger Food, Craft Beer",
+    "platforms": {
+      "swiggy": {
+        "rating": 4.4,
+        "source_url": "https://www.swiggy.com/dineout/toit-brewpub-indiranagar-bangalore",
+        "offers": [
+          {
+            "offer_title": "Flat Rs 300 off on food bill above Rs 1000",
+            "discount_percentage": null,
+            "discount_value": 300,
+            "max_discount": null,
+            "min_order_value": 1000,
+            "valid_days": "Mon-Thu",
+            "valid_times": "12pm-7pm",
+            "terms": "Valid on food only. Not applicable on alcohol."
+          }
+        ]
+      },
+      "zomato": {
+        "rating": 4.5,
+        "source_url": "https://www.zomato.com/bangalore/toit-brewpub-indiranagar/dining",
+        "offers": [
+          {
+            "offer_title": "25% off on food up to ₹500",
+            "discount_percentage": 25,
+            "discount_value": null,
+            "max_discount": 500,
+            "min_order_value": 800,
+            "valid_days": "Mon-Thu",
+            "valid_times": "12pm-6pm",
+            "terms": "Not valid on weekends. Not applicable on alcohol."
+          }
+        ]
+      },
+      "eazydiner": {
+        "rating": 4.4,
+        "source_url": "https://www.eazydiner.com/bengaluru/toit-brewpub-indiranagar-1234",
+        "offers": [
+          {
+            "offer_title": "Up to 25% off on total bill",
+            "discount_percentage": 25,
+            "discount_value": null,
+            "max_discount": null,
+            "min_order_value": 800,
+            "valid_days": "Mon-Sun",
+            "valid_times": "All Day",
+            "terms": "Pre-booking required via EazyDiner. Valid for table of 2+."
+          },
+          {
+            "offer_title": "Complimentary welcome drink per person",
+            "discount_percentage": null,
+            "discount_value": null,
+            "max_discount": null,
+            "min_order_value": 600,
+            "valid_days": "Mon-Sun",
+            "valid_times": "All Day",
+            "terms": "One complimentary welcome drink (non-alcoholic) per person on booking."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "restaurant_name": "Truffles",
+    "locality": "MG Road",
+    "city": "Bengaluru",
+    "address": "17, St Marks Road, Bengaluru, Karnataka 560001",
+    "latitude": 12.9716,
+    "longitude": 77.5975,
+    "cuisine": "American, Burgers, Fast Food",
+    "platforms": {
+      "swiggy": {
+        "rating": 4.3,
+        "source_url": "https://www.swiggy.com/dineout/truffles-st-marks-road-bangalore",
+        "offers": [
+          {
+            "offer_title": "15% off on total bill",
+            "discount_percentage": 15,
+            "discount_value": null,
+            "max_discount": 250,
+            "min_order_value": 400,
+            "valid_days": "Mon-Sun",
+            "valid_times": "All Day",
+            "terms": "Valid on dine-in. Cannot be combined with other offers."
+          }
+        ]
+      },
+      "zomato": {
+        "rating": 4.3,
+        "source_url": "https://www.zomato.com/bangalore/truffles-st-marks-road/dining",
+        "offers": [
+          {
+            "offer_title": "20% off on food bill up to ₹300",
+            "discount_percentage": 20,
+            "discount_value": null,
+            "max_discount": 300,
+            "min_order_value": 400,
+            "valid_days": "Mon-Fri",
+            "valid_times": "12pm-5pm",
+            "terms": "Valid for Zomato Pro members only."
+          }
+        ]
+      },
+      "eazydiner": {
+        "rating": 4.2,
+        "source_url": "https://www.eazydiner.com/bengaluru/truffles-st-marks-road-2002",
+        "offers": [
+          {
+            "offer_title": "Up to 20% off on food bill",
+            "discount_percentage": 20,
+            "discount_value": null,
+            "max_discount": 300,
+            "min_order_value": 400,
+            "valid_days": "Mon-Sun",
+            "valid_times": "All Day",
+            "terms": "Booking required via EazyDiner at least 1 hour in advance."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "restaurant_name": "Meghana Foods",
+    "locality": "Brigade Road",
+    "city": "Bengaluru",
+    "address": "107, Residency Road, Bengaluru, Karnataka 560025",
+    "latitude": 12.9724,
+    "longitude": 77.6085,
+    "cuisine": "Biryani, Andhra, South Indian",
+    "platforms": {
+      "swiggy": {
+        "rating": 4.5,
+        "source_url": "https://www.swiggy.com/dineout/meghana-foods-residency-road-bangalore",
+        "offers": [
+          {
+            "offer_title": "20% off on food bill above Rs 500",
+            "discount_percentage": 20,
+            "discount_value": null,
+            "max_discount": 350,
+            "min_order_value": 500,
+            "valid_days": "Mon-Sun",
+            "valid_times": "All Day",
+            "terms": "Valid on dine-in only."
+          }
+        ]
+      },
+      "zomato": {
+        "rating": 4.5,
+        "source_url": "https://www.zomato.com/bangalore/meghana-foods-residency-road/dining",
+        "offers": [
+          {
+            "offer_title": "30% off on food bill up to ₹600",
+            "discount_percentage": 30,
+            "discount_value": null,
+            "max_discount": 600,
+            "min_order_value": 500,
+            "valid_days": "Mon-Sun",
+            "valid_times": "All Day",
+            "terms": "Valid for Zomato Pro members. Table booking required."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "restaurant_name": "The Only Place",
+    "locality": "MG Road",
+    "city": "Bengaluru",
+    "address": "13, Museum Road, Bengaluru, Karnataka 560025",
+    "latitude": 12.9692,
+    "longitude": 77.6041,
+    "cuisine": "American, Steakhouse, Continental",
+    "platforms": {
+      "swiggy": {
+        "rating": 4.1,
+        "source_url": "https://www.swiggy.com/dineout/the-only-place-museum-road-bangalore",
+        "offers": [
+          {
+            "offer_title": "20% off up to Rs 500 on food bill",
+            "discount_percentage": 20,
+            "discount_value": null,
+            "max_discount": 500,
+            "min_order_value": 600,
+            "valid_days": "Mon-Fri",
+            "valid_times": "12pm-3pm",
+            "terms": "Valid on dine-in only."
+          }
+        ]
+      },
+      "zomato": {
+        "rating": 4.2,
+        "source_url": "https://www.zomato.com/bangalore/the-only-place-museum-road/dining",
+        "offers": [
+          {
+            "offer_title": "25% off on food bill",
+            "discount_percentage": 25,
+            "discount_value": null,
+            "max_discount": 500,
+            "min_order_value": 600,
+            "valid_days": "Mon-Fri",
+            "valid_times": "12pm-4pm",
+            "terms": "Zomato Pro exclusive. Not valid on weekends."
+          }
+        ]
+      },
+      "eazydiner": {
+        "rating": 4.1,
+        "source_url": "https://www.eazydiner.com/bengaluru/the-only-place-museum-road-7890",
+        "offers": [
+          {
+            "offer_title": "Up to 25% off on total food bill",
+            "discount_percentage": 25,
+            "discount_value": null,
+            "max_discount": 500,
+            "min_order_value": 700,
+            "valid_days": "Mon-Sun",
+            "valid_times": "Lunch: 12pm-3:30pm",
+            "terms": "Pre-booking required via EazyDiner app or website."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "restaurant_name": "Fatty Bao",
+    "locality": "Indiranagar",
+    "city": "Bengaluru",
+    "address": "Ground Floor, 80 Feet Road, Indiranagar, Bengaluru, Karnataka 560038",
+    "latitude": 12.9789,
+    "longitude": 77.6394,
+    "cuisine": "Asian, Pan Asian, Japanese",
+    "platforms": {
+      "swiggy": {
+        "rating": 4.0,
+        "source_url": "https://www.swiggy.com/dineout/fatty-bao-indiranagar-bangalore",
+        "offers": [
+          {
+            "offer_title": "Flat Rs 200 off on bills above Rs 800",
+            "discount_percentage": null,
+            "discount_value": 200,
+            "max_discount": null,
+            "min_order_value": 800,
+            "valid_days": "Mon-Sun",
+            "valid_times": "12pm-4pm",
+            "terms": "Valid for table bookings via Swiggy Dineout."
+          }
+        ]
+      },
+      "zomato": {
+        "rating": 4.0,
+        "source_url": "https://www.zomato.com/bangalore/fatty-bao-indiranagar/dining",
+        "offers": [
+          {
+            "offer_title": "25% off on food up to ₹400",
+            "discount_percentage": 25,
+            "discount_value": null,
+            "max_discount": 400,
+            "min_order_value": 700,
+            "valid_days": "Mon-Thu",
+            "valid_times": "All Day",
+            "terms": "Zomato Pro members only."
+          }
+        ]
+      },
+      "eazydiner": {
+        "rating": 4.0,
+        "source_url": "https://www.eazydiner.com/bengaluru/fatty-bao-indiranagar-2345",
+        "offers": [
+          {
+            "offer_title": "Up to 25% off on food bill",
+            "discount_percentage": 25,
+            "discount_value": null,
+            "max_discount": 450,
+            "min_order_value": 600,
+            "valid_days": "Mon-Sun",
+            "valid_times": "All Day",
+            "terms": "Applicable on pre-booked tables. Not valid on weekends after 8pm."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "restaurant_name": "Barbeque Nation",
+    "locality": "Brigade Road",
+    "city": "Bengaluru",
+    "address": "Residency Road, Bengaluru, Karnataka 560025",
+    "latitude": 12.9726,
+    "longitude": 77.6091,
+    "cuisine": "Barbeque, North Indian, Kebabs",
+    "platforms": {
+      "swiggy": {
+        "rating": 4.3,
+        "source_url": "https://www.swiggy.com/dineout/barbeque-nation-residency-road-bangalore",
+        "offers": [
+          {
+            "offer_title": "20% off on buffet for 2 or more",
+            "discount_percentage": 20,
+            "discount_value": null,
+            "max_discount": 500,
+            "min_order_value": 1000,
+            "valid_days": "Mon-Sun",
+            "valid_times": "Lunch: 12pm-4pm",
+            "terms": "Prior reservation mandatory. Applicable on buffet price."
+          }
+        ]
+      },
+      "zomato": {
+        "rating": 4.3,
+        "source_url": "https://www.zomato.com/bangalore/barbeque-nation-residency-road/dining",
+        "offers": [
+          {
+            "offer_title": "30% off on buffet for 2 or more",
+            "discount_percentage": 30,
+            "discount_value": null,
+            "max_discount": 700,
+            "min_order_value": 1200,
+            "valid_days": "Mon-Sun",
+            "valid_times": "Lunch: 12pm-4pm",
+            "terms": "Prior reservation mandatory. Applicable on buffet price."
+          }
+        ]
+      },
+      "eazydiner": {
+        "rating": 4.3,
+        "source_url": "https://www.eazydiner.com/bengaluru/barbeque-nation-residency-road-6789",
+        "offers": [
+          {
+            "offer_title": "Up to 25% off on buffet price",
+            "discount_percentage": 25,
+            "discount_value": null,
+            "max_discount": 600,
+            "min_order_value": 1000,
+            "valid_days": "Mon-Sun",
+            "valid_times": "All Day",
+            "terms": "Reservation required minimum 4 hours in advance."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "restaurant_name": "Haiku",
+    "locality": "MG Road",
+    "city": "Bengaluru",
+    "address": "6th Floor, UB City, Vittal Mallya Road, Bengaluru, Karnataka 560001",
+    "latitude": 12.9718,
+    "longitude": 77.5975,
+    "cuisine": "Japanese, Asian, Sushi",
+    "platforms": {
+      "swiggy": {
+        "rating": 4.5,
+        "source_url": "https://www.swiggy.com/dineout/haiku-ub-city-bangalore",
+        "offers": [
+          {
+            "offer_title": "20% off on total bill",
+            "discount_percentage": 20,
+            "discount_value": null,
+            "max_discount": 600,
+            "min_order_value": 1200,
+            "valid_days": "Mon-Fri",
+            "valid_times": "12pm-3pm",
+            "terms": "Prior reservation required. Not valid on weekends."
+          }
+        ]
+      },
+      "zomato": {
+        "rating": 4.5,
+        "source_url": "https://www.zomato.com/bangalore/haiku-ub-city/dining",
+        "offers": [
+          {
+            "offer_title": "25% off on food up to ₹700",
+            "discount_percentage": 25,
+            "discount_value": null,
+            "max_discount": 700,
+            "min_order_value": 1500,
+            "valid_days": "Mon-Fri",
+            "valid_times": "12pm-3pm",
+            "terms": "Zomato Pro exclusive. Table booking required."
+          }
+        ]
+      },
+      "eazydiner": {
+        "rating": 4.5,
+        "source_url": "https://www.eazydiner.com/bengaluru/haiku-ub-city-5678",
+        "offers": [
+          {
+            "offer_title": "Up to 25% off on food bill",
+            "discount_percentage": 25,
+            "discount_value": null,
+            "max_discount": 700,
+            "min_order_value": 1500,
+            "valid_days": "Mon-Thu",
+            "valid_times": "Lunch: 12pm-3pm, Dinner: 7pm-10pm",
+            "terms": "Pre-booking required. Not valid on Friday and Saturday evenings."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "restaurant_name": "Karavalli",
+    "locality": "MG Road",
+    "city": "Bengaluru",
+    "address": "Gateway Hotel, 66, Residency Road, Bengaluru, Karnataka 560025",
+    "latitude": 12.9718,
+    "longitude": 77.6041,
+    "cuisine": "Coastal, Seafood, Kerala",
+    "platforms": {
+      "swiggy": {
+        "rating": 4.6,
+        "source_url": "https://www.swiggy.com/dineout/karavalli-gateway-hotel-bangalore",
+        "offers": [
+          {
+            "offer_title": "15% off on total bill for 2+ guests",
+            "discount_percentage": 15,
+            "discount_value": null,
+            "max_discount": 600,
+            "min_order_value": 1000,
+            "valid_days": "Mon-Fri",
+            "valid_times": "Lunch: 12:30pm-3pm",
+            "terms": "Advance booking required."
+          }
+        ]
+      },
+      "zomato": {
+        "rating": 4.6,
+        "source_url": "https://www.zomato.com/bangalore/karavalli-residency-road/dining",
+        "offers": [
+          {
+            "offer_title": "25% off on total bill for 2+ guests",
+            "discount_percentage": 25,
+            "discount_value": null,
+            "max_discount": 800,
+            "min_order_value": 1500,
+            "valid_days": "Mon-Fri",
+            "valid_times": "Lunch: 12:30pm-3pm",
+            "terms": "Reservation required. Valid for Zomato Pro members."
+          }
+        ]
+      },
+      "eazydiner": {
+        "rating": 4.7,
+        "source_url": "https://www.eazydiner.com/bengaluru/karavalli-residency-road-9012",
+        "offers": [
+          {
+            "offer_title": "Up to 20% off on total bill",
+            "discount_percentage": 20,
+            "discount_value": null,
+            "max_discount": 800,
+            "min_order_value": 1200,
+            "valid_days": "Mon-Sun",
+            "valid_times": "All Day",
+            "terms": "Advance booking required. Valid for 2-6 guests."
+          },
+          {
+            "offer_title": "Complimentary dessert for table of 4+",
+            "discount_percentage": null,
+            "discount_value": null,
+            "max_discount": null,
+            "min_order_value": 2000,
+            "valid_days": "Mon-Sun",
+            "valid_times": "All Day",
+            "terms": "One complimentary dessert platter for tables of 4 or more."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "restaurant_name": "Communiti",
+    "locality": "Brigade Road",
+    "city": "Bengaluru",
+    "address": "1, Church Street, Bengaluru, Karnataka 560001",
+    "latitude": 12.9731,
+    "longitude": 77.6088,
+    "cuisine": "Continental, European, Cafe",
+    "platforms": {
+      "swiggy": {
+        "rating": 4.2,
+        "source_url": "https://www.swiggy.com/dineout/communiti-church-street-bangalore",
+        "offers": [
+          {
+            "offer_title": "25% off on food bill, up to Rs 400",
+            "discount_percentage": 25,
+            "discount_value": null,
+            "max_discount": 400,
+            "min_order_value": 500,
+            "valid_days": "Mon-Sun",
+            "valid_times": "All Day",
+            "terms": "Applicable on a minimum table booking for 2 persons."
+          }
+        ]
+      },
+      "zomato": {
+        "rating": 4.2,
+        "source_url": "https://www.zomato.com/bangalore/communiti-church-street/dining",
+        "offers": [
+          {
+            "offer_title": "25% off on total bill up to ₹400",
+            "discount_percentage": 25,
+            "discount_value": null,
+            "max_discount": 400,
+            "min_order_value": 500,
+            "valid_days": "Mon-Thu",
+            "valid_times": "All Day",
+            "terms": "Zomato Pro members only."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "restaurant_name": "Windmills Craftworks",
+    "locality": "Whitefield",
+    "city": "Bengaluru",
+    "address": "1, Whitefield Main Road, Whitefield, Bengaluru, Karnataka 560066",
+    "latitude": 12.9698,
+    "longitude": 77.7499,
+    "cuisine": "American, Continental, Craft Beer",
+    "platforms": {
+      "swiggy": {
+        "rating": 4.3,
+        "source_url": "https://www.swiggy.com/dineout/windmills-craftworks-whitefield-bangalore",
+        "offers": [
+          {
+            "offer_title": "20% off on food bill up to Rs 500",
+            "discount_percentage": 20,
+            "discount_value": null,
+            "max_discount": 500,
+            "min_order_value": 700,
+            "valid_days": "Mon-Fri",
+            "valid_times": "12pm-6pm",
+            "terms": "Booking required via Swiggy Dineout."
+          }
+        ]
+      },
+      "zomato": {
+        "rating": 4.3,
+        "source_url": "https://www.zomato.com/bangalore/windmills-craftworks-whitefield/dining",
+        "offers": [
+          {
+            "offer_title": "25% off on food bill",
+            "discount_percentage": 25,
+            "discount_value": null,
+            "max_discount": 500,
+            "min_order_value": 700,
+            "valid_days": "Mon-Fri",
+            "valid_times": "12pm-6pm",
+            "terms": "Zomato Pro required. Not applicable on alcohol."
+          }
+        ]
+      },
+      "eazydiner": {
+        "rating": 4.3,
+        "source_url": "https://www.eazydiner.com/bengaluru/windmills-craftworks-whitefield-4567",
+        "offers": [
+          {
+            "offer_title": "Up to 20% off on food bill",
+            "discount_percentage": 20,
+            "discount_value": null,
+            "max_discount": 400,
+            "min_order_value": 600,
+            "valid_days": "Mon-Fri",
+            "valid_times": "Lunch: 12pm-4pm",
+            "terms": "Pre-booking required. Not applicable on special events."
+          },
+          {
+            "offer_title": "Complimentary appetizer on booking for 4+",
+            "discount_percentage": null,
+            "discount_value": null,
+            "max_discount": null,
+            "min_order_value": 1200,
+            "valid_days": "Mon-Sun",
+            "valid_times": "All Day",
+            "terms": "One complimentary appetizer platter for tables of 4 or more."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "restaurant_name": "AB's — Absolute Barbecues",
+    "locality": "Whitefield",
+    "city": "Bengaluru",
+    "address": "ITPL Main Road, Whitefield, Bengaluru, Karnataka 560066",
+    "latitude": 12.9786,
+    "longitude": 77.7510,
+    "cuisine": "Barbeque, American, Multi-Cuisine",
+    "platforms": {
+      "swiggy": {
+        "rating": 4.2,
+        "source_url": "https://www.swiggy.com/dineout/abs-absolute-barbecues-whitefield-bangalore",
+        "offers": [
+          {
+            "offer_title": "20% off on unlimited BBQ buffet",
+            "discount_percentage": 20,
+            "discount_value": null,
+            "max_discount": 400,
+            "min_order_value": 900,
+            "valid_days": "Mon-Fri",
+            "valid_times": "Lunch only: 12pm-4pm",
+            "terms": "Prior booking required via Swiggy Dineout."
+          }
+        ]
+      },
+      "zomato": {
+        "rating": 4.2,
+        "source_url": "https://www.zomato.com/bangalore/abs-absolute-barbecues-whitefield/dining",
+        "offers": [
+          {
+            "offer_title": "25% off on unlimited BBQ buffet",
+            "discount_percentage": 25,
+            "discount_value": null,
+            "max_discount": 500,
+            "min_order_value": 900,
+            "valid_days": "Mon-Fri",
+            "valid_times": "Lunch only: 12pm-4pm",
+            "terms": "Online booking required. Valid for Zomato Pro members."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "restaurant_name": "Hammered",
+    "locality": "HSR Layout",
+    "city": "Bengaluru",
+    "address": "628, 12th Main, HSR Layout, Bengaluru, Karnataka 560102",
+    "latitude": 12.9116,
+    "longitude": 77.6389,
+    "cuisine": "American, Pub Food, Burgers",
+    "platforms": {
+      "swiggy": {
+        "rating": 4.0,
+        "source_url": "https://www.swiggy.com/dineout/hammered-hsr-layout-bangalore",
+        "offers": [
+          {
+            "offer_title": "15% off on food bill",
+            "discount_percentage": 15,
+            "discount_value": null,
+            "max_discount": 300,
+            "min_order_value": 400,
+            "valid_days": "Mon-Thu",
+            "valid_times": "All Day",
+            "terms": "Valid on dine-in only. Not valid on public holidays."
+          }
+        ]
+      },
+      "zomato": {
+        "rating": 4.0,
+        "source_url": "https://www.zomato.com/bangalore/hammered-hsr-layout/dining",
+        "offers": [
+          {
+            "offer_title": "25% off on food bill",
+            "discount_percentage": 25,
+            "discount_value": null,
+            "max_discount": 350,
+            "min_order_value": 400,
+            "valid_days": "Mon-Thu",
+            "valid_times": "All Day",
+            "terms": "Zomato Pro exclusive. Not valid on weekends."
+          }
+        ]
+      },
+      "eazydiner": {
+        "rating": 4.0,
+        "source_url": "https://www.eazydiner.com/bengaluru/hammered-hsr-layout-1122",
+        "offers": [
+          {
+            "offer_title": "Up to 20% off on food bill",
+            "discount_percentage": 20,
+            "discount_value": null,
+            "max_discount": 350,
+            "min_order_value": 500,
+            "valid_days": "Mon-Thu",
+            "valid_times": "All Day",
+            "terms": "EazyDiner booking required. Not valid on live event nights."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "restaurant_name": "Brahmin's Coffee Bar",
+    "locality": "Jayanagar",
+    "city": "Bengaluru",
+    "address": "15, Shankarpuram, Basavanagudi, Bengaluru, Karnataka 560004",
+    "latitude": 12.9415,
+    "longitude": 77.5720,
+    "cuisine": "South Indian, Breakfast, Coffee",
+    "platforms": {
+      "swiggy": {
+        "rating": 4.6,
+        "source_url": "https://www.swiggy.com/dineout/brahmins-coffee-bar-basavanagudi-bangalore",
+        "offers": [
+          {
+            "offer_title": "10% off on total bill",
+            "discount_percentage": 10,
+            "discount_value": null,
+            "max_discount": 80,
+            "min_order_value": 150,
+            "valid_days": "Mon-Fri",
+            "valid_times": "7am-12pm",
+            "terms": "Valid on weekdays only. Excludes festive days."
+          }
+        ]
+      },
+      "zomato": {
+        "rating": 4.6,
+        "source_url": "https://www.zomato.com/bangalore/brahmins-coffee-bar-basavanagudi/dining",
+        "offers": [
+          {
+            "offer_title": "10% off on total bill",
+            "discount_percentage": 10,
+            "discount_value": null,
+            "max_discount": 100,
+            "min_order_value": 150,
+            "valid_days": "Mon-Fri",
+            "valid_times": "7am-12pm",
+            "terms": "Valid on weekdays only."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "restaurant_name": "Farmlore",
+    "locality": "Malleshwaram",
+    "city": "Bengaluru",
+    "address": "1/2, Magadi Main Road, Rajajinagar, Bengaluru, Karnataka 560055",
+    "latitude": 12.9941,
+    "longitude": 77.5535,
+    "cuisine": "European, Farm-to-Table, Continental",
+    "platforms": {
+      "swiggy": {
+        "rating": 4.4,
+        "source_url": "https://www.swiggy.com/dineout/farmlore-rajajinagar-bangalore",
+        "offers": [
+          {
+            "offer_title": "20% off on 7-course tasting menu",
+            "discount_percentage": 20,
+            "discount_value": null,
+            "max_discount": 900,
+            "min_order_value": 2000,
+            "valid_days": "Mon-Thu",
+            "valid_times": "Dinner: 7pm-10pm",
+            "terms": "Pre-booking mandatory. 24-hour cancellation policy."
+          }
+        ]
+      },
+      "zomato": {
+        "rating": 4.4,
+        "source_url": "https://www.zomato.com/bangalore/farmlore-rajajinagar/dining",
+        "offers": [
+          {
+            "offer_title": "25% off on 7-course tasting menu",
+            "discount_percentage": 25,
+            "discount_value": null,
+            "max_discount": 1000,
+            "min_order_value": 2000,
+            "valid_days": "Mon-Thu",
+            "valid_times": "Dinner: 7pm-10pm",
+            "terms": "Pre-booking mandatory. 24-hour cancellation policy."
+          }
+        ]
+      },
+      "eazydiner": {
+        "rating": 4.4,
+        "source_url": "https://www.eazydiner.com/bengaluru/farmlore-rajajinagar-3456",
+        "offers": [
+          {
+            "offer_title": "Up to 15% off on tasting menus",
+            "discount_percentage": 15,
+            "discount_value": null,
+            "max_discount": 1000,
+            "min_order_value": 3000,
+            "valid_days": "Mon-Thu",
+            "valid_times": "Dinner: 7pm-10pm",
+            "terms": "24-hour advance booking required. Cancellation policy applies."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "restaurant_name": "The Permit Room",
+    "locality": "MG Road",
+    "city": "Bengaluru",
+    "address": "3, Cunningham Road, Bengaluru, Karnataka 560052",
+    "latitude": 12.9854,
+    "longitude": 77.6001,
+    "cuisine": "South Indian, Kerala, Cocktails",
+    "platforms": {
+      "swiggy": {
+        "rating": 4.3,
+        "source_url": "https://www.swiggy.com/dineout/the-permit-room-cunningham-road-bangalore",
+        "offers": [
+          {
+            "offer_title": "20% off on food bill",
+            "discount_percentage": 20,
+            "discount_value": null,
+            "max_discount": 450,
+            "min_order_value": 600,
+            "valid_days": "Mon-Wed",
+            "valid_times": "12pm-4pm",
+            "terms": "Not applicable on beverages."
+          }
+        ]
+      },
+      "zomato": {
+        "rating": 4.3,
+        "source_url": "https://www.zomato.com/bangalore/the-permit-room-cunningham-road/dining",
+        "offers": [
+          {
+            "offer_title": "30% off on food bill",
+            "discount_percentage": 30,
+            "discount_value": null,
+            "max_discount": 600,
+            "min_order_value": 700,
+            "valid_days": "Mon-Wed",
+            "valid_times": "12pm-4pm",
+            "terms": "Not applicable on beverages. Zomato Pro required."
+          }
+        ]
+      },
+      "eazydiner": {
+        "rating": 4.3,
+        "source_url": "https://www.eazydiner.com/bengaluru/the-permit-room-cunningham-road-8901",
+        "offers": [
+          {
+            "offer_title": "Up to 25% off on total food bill",
+            "discount_percentage": 25,
+            "discount_value": null,
+            "max_discount": 500,
+            "min_order_value": 700,
+            "valid_days": "Mon-Sun",
+            "valid_times": "All Day",
+            "terms": "Online booking required at least 2 hours in advance."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "restaurant_name": "Koshy's",
+    "locality": "MG Road",
+    "city": "Bengaluru",
+    "address": "39, St Marks Road, Bengaluru, Karnataka 560001",
+    "latitude": 12.9711,
+    "longitude": 77.5966,
+    "cuisine": "Continental, Cafe, Breakfast",
+    "platforms": {
+      "swiggy": {
+        "rating": 4.2,
+        "source_url": "https://www.swiggy.com/dineout/koshys-st-marks-road-bangalore",
+        "offers": [
+          {
+            "offer_title": "15% off on total bill above Rs 400",
+            "discount_percentage": 15,
+            "discount_value": null,
+            "max_discount": 200,
+            "min_order_value": 400,
+            "valid_days": "Mon-Fri",
+            "valid_times": "8am-5pm",
+            "terms": "Valid on weekdays only."
+          }
+        ]
+      },
+      "zomato": {
+        "rating": 4.2,
+        "source_url": "https://www.zomato.com/bangalore/koshys-st-marks-road/dining",
+        "offers": [
+          {
+            "offer_title": "25% off on total bill",
+            "discount_percentage": 25,
+            "discount_value": null,
+            "max_discount": 400,
+            "min_order_value": 400,
+            "valid_days": "Mon-Fri",
+            "valid_times": "8am-5pm",
+            "terms": "Applicable for walk-in customers on weekdays."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "restaurant_name": "The Humming Tree",
+    "locality": "Ashok Nagar",
+    "city": "Bengaluru",
+    "address": "12, Wood Street, Ashok Nagar, Bengaluru, Karnataka 560025",
+    "latitude": 12.9701,
+    "longitude": 77.6085,
+    "cuisine": "Continental, American, Bar Food",
+    "platforms": {
+      "swiggy": {
+        "rating": 4.1,
+        "source_url": "https://www.swiggy.com/dineout/the-humming-tree-ashok-nagar-bangalore",
+        "offers": [
+          {
+            "offer_title": "Flat Rs 150 off on food above Rs 600",
+            "discount_percentage": null,
+            "discount_value": 150,
+            "max_discount": null,
+            "min_order_value": 600,
+            "valid_days": "Mon-Thu",
+            "valid_times": "All Day",
+            "terms": "Valid on dine-in only. Not valid on live event nights."
+          }
+        ]
+      },
+      "zomato": {
+        "rating": 4.1,
+        "source_url": "https://www.zomato.com/bangalore/the-humming-tree-ashok-nagar/dining",
+        "offers": [
+          {
+            "offer_title": "25% off on food bill",
+            "discount_percentage": 25,
+            "discount_value": null,
+            "max_discount": 300,
+            "min_order_value": 500,
+            "valid_days": "Mon-Thu",
+            "valid_times": "All Day",
+            "terms": "Not valid on event nights. Zomato Pro exclusive."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "restaurant_name": "CTR (Central Tiffin Room)",
+    "locality": "Malleshwaram",
+    "city": "Bengaluru",
+    "address": "7th Cross, Margosa Road, Malleshwaram, Bengaluru, Karnataka 560003",
+    "latitude": 13.0027,
+    "longitude": 77.5705,
+    "cuisine": "South Indian, Breakfast, Dosa",
+    "platforms": {
+      "swiggy": {
+        "rating": 4.5,
+        "source_url": "https://www.swiggy.com/dineout/ctr-central-tiffin-room-malleshwaram-bangalore",
+        "offers": [
+          {
+            "offer_title": "10% off on total bill",
+            "discount_percentage": 10,
+            "discount_value": null,
+            "max_discount": 80,
+            "min_order_value": 150,
+            "valid_days": "Mon-Sun",
+            "valid_times": "7am-11am",
+            "terms": "Applicable on breakfast only. Not valid on weekends after 9am."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "restaurant_name": "Punjabi Dhaba",
+    "locality": "JP Nagar",
+    "city": "Bengaluru",
+    "address": "24th Main, JP Nagar 6th Phase, Bengaluru, Karnataka 560078",
+    "latitude": 12.8989,
+    "longitude": 77.5840,
+    "cuisine": "North Indian, Punjabi, Mughlai",
+    "platforms": {
+      "swiggy": {
+        "rating": 4.1,
+        "source_url": "https://www.swiggy.com/dineout/punjabi-dhaba-jp-nagar-bangalore",
+        "offers": [
+          {
+            "offer_title": "20% off on total food bill",
+            "discount_percentage": 20,
+            "discount_value": null,
+            "max_discount": 300,
+            "min_order_value": 400,
+            "valid_days": "Mon-Sun",
+            "valid_times": "All Day",
+            "terms": "Valid on dine-in only."
+          }
+        ]
+      },
+      "zomato": {
+        "rating": 4.0,
+        "source_url": "https://www.zomato.com/bangalore/punjabi-dhaba-jp-nagar/dining",
+        "offers": [
+          {
+            "offer_title": "25% off on food bill up to ₹350",
+            "discount_percentage": 25,
+            "discount_value": null,
+            "max_discount": 350,
+            "min_order_value": 400,
+            "valid_days": "Mon-Fri",
+            "valid_times": "All Day",
+            "terms": "Zomato Pro required."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "restaurant_name": "Grasshopper",
+    "locality": "Indiranagar",
+    "city": "Bengaluru",
+    "address": "First Floor, 1 Church Street, Indiranagar, Bengaluru, Karnataka 560038",
+    "latitude": 12.9782,
+    "longitude": 77.6392,
+    "cuisine": "Continental, Mediterranean, European",
+    "platforms": {
+      "swiggy": {
+        "rating": 4.4,
+        "source_url": "https://www.swiggy.com/dineout/grasshopper-indiranagar-bangalore",
+        "offers": [
+          {
+            "offer_title": "25% off on food bill above Rs 1200",
+            "discount_percentage": 25,
+            "discount_value": null,
+            "max_discount": 700,
+            "min_order_value": 1200,
+            "valid_days": "Mon-Thu",
+            "valid_times": "12pm-3pm",
+            "terms": "Advance reservation required. Not valid on weekends."
+          }
+        ]
+      },
+      "zomato": {
+        "rating": 4.4,
+        "source_url": "https://www.zomato.com/bangalore/grasshopper-indiranagar/dining",
+        "offers": [
+          {
+            "offer_title": "30% off on food bill",
+            "discount_percentage": 30,
+            "discount_value": null,
+            "max_discount": 800,
+            "min_order_value": 1200,
+            "valid_days": "Mon-Thu",
+            "valid_times": "Lunch: 12pm-3pm",
+            "terms": "Zomato Pro exclusive. Reservation required."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "restaurant_name": "Ebony",
+    "locality": "MG Road",
+    "city": "Bengaluru",
+    "address": "13th Floor, Barton Centre, MG Road, Bengaluru, Karnataka 560001",
+    "latitude": 12.9760,
+    "longitude": 77.6070,
+    "cuisine": "Multi-Cuisine, Continental, North Indian",
+    "platforms": {
+      "swiggy": {
+        "rating": 4.2,
+        "source_url": "https://www.swiggy.com/dineout/ebony-barton-centre-mg-road-bangalore",
+        "offers": [
+          {
+            "offer_title": "20% off on total bill",
+            "discount_percentage": 20,
+            "discount_value": null,
+            "max_discount": 500,
+            "min_order_value": 800,
+            "valid_days": "Mon-Fri",
+            "valid_times": "Lunch: 12pm-3:30pm",
+            "terms": "Prior reservation recommended."
+          }
+        ]
+      },
+      "zomato": {
+        "rating": 4.2,
+        "source_url": "https://www.zomato.com/bangalore/ebony-mg-road/dining",
+        "offers": [
+          {
+            "offer_title": "25% off on lunch buffet",
+            "discount_percentage": 25,
+            "discount_value": null,
+            "max_discount": 600,
+            "min_order_value": 900,
+            "valid_days": "Mon-Fri",
+            "valid_times": "12pm-3pm",
+            "terms": "Zomato Pro members only."
+          }
+        ]
+      },
+      "eazydiner": {
+        "rating": 4.2,
+        "source_url": "https://www.eazydiner.com/bengaluru/ebony-mg-road-5566",
+        "offers": [
+          {
+            "offer_title": "Up to 20% off on total bill",
+            "discount_percentage": 20,
+            "discount_value": null,
+            "max_discount": 500,
+            "min_order_value": 800,
+            "valid_days": "Mon-Sun",
+            "valid_times": "All Day",
+            "terms": "Booking required via EazyDiner."
+          }
+        ]
+      }
+    }
+  }
+]
